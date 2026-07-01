@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+tmp/
+
+# Local data and generated artefacts
+data/*.csv
+data/*.xlsx
+data/*.xls
+artifacts/
+reports/*.json
+reports/*.csv
+reports/*.png
+
+# Keep project documentation
+!data/README.md
+!docs/
+!tests/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

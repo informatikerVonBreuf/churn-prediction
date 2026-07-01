@@ -1,0 +1,21 @@
+name: churn-caixa
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - statsmodels
+  - joblib
+  - streamlit
+  - xgboost
+  - imbalanced-learn
+  - jupyter
+  - nbformat
+  - ipykernel
+  - pytest
+  - pip
